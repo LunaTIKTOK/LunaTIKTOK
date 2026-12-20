@@ -1,125 +1,19 @@
-Hi, I'm LunaTikTok Envisioning the architecture of a post-anthropocentric world — one protocol at a time.  
+# Kenneth Shank
 
-Creative technologist | Systems thinker | Builder of planetary infrastructure
+**I build and test AI workflows that can show what they did and stop when the evidence is missing.**
 
-# Cognitive Firewall Systems
+I work on agent verification and evaluation at Petit Lapin Trading Ltd. I use AI coding tools to turn a failure case into a runnable prototype, then test what the system does when the model or provider is wrong.
 
-I build deterministic control layers for AI agents.
+## Start here
 
-Most systems today focus on improving model reasoning.  
-I focus on the layer that decides whether an agent is allowed to act at all.
+| Project | What you can see in minutes | What it does not prove |
+| --- | --- | --- |
+| [Work Receipts](https://github.com/LunaTIKTOK/work-receipts) | The buyer independently calculates 35, rejects 36 with the same source citation, and records a valid acceptance only once. Run `python -B demo_buyer.py`. | One pinned test on synthetic data, not upstream truth or payment authorization. |
+| [CF-KYA Refund Sandbox](https://github.com/LunaTIKTOK/cf-kya-refund-sandbox) | A mock provider records a refund and times out. The workflow reconciles the original effect rather than sending a second refund. Run `python -B demo.py`. | Local simulation only. The gate and a conventional backend passed the same seven control cases; no demonstrated advantage yet. |
+| [Petit Lapin MCP](https://github.com/LunaTIKTOK/petit-lapin-mcp) | Two installable tools surface counterevidence and check declared authority. The repository includes a stdio smoke test. | Advisory only. They can't grant permission or establish that evidence is true. |
 
----
+## How I make decisions
 
-## Core Work
+[Why I kept a trading model out of deployment](case-studies/lenny-paper-evaluation.md). A challenger didn't beat market odds on fresh paper data. Separately, forcing more entries lost money despite a positive win rate. The decision was to keep the benchmark, not move the goalposts.
 
-### Cognitive Firewall
-
-A runtime governance system that sits between AI reasoning and real-world execution.
-
-It:
-
-- intercepts agent intent before execution  
-- enforces hard constraints (not advisory rules)  
-- blocks unsafe or incoherent actions  
-- detects domain mismatch (wrong reasoning applied to the wrong system)  
-- issues execution authority only when conditions are satisfied  
-
-If this system is in the execution path:
-
-→ the agent cannot act without it  
-
----
-
-## Why This Exists
-
-AI systems are probabilistic.
-
-Execution is not.
-
-When AI agents move from generating text to taking actions, the failure mode is no longer incorrect output — it becomes real-world damage.
-
-The current stack lacks a deterministic control layer.
-
-This work is focused on building that layer.
-
----
-
-## Thesis
-
-- Governance must exist outside the model  
-- Execution must be gated, not suggested  
-- Verification must precede action  
-- Safety must be enforced at the system boundary  
-
----
-
-## Direction
-
-This evolves toward:
-
-- agent execution firewalls  
-- API and wallet enforcement layers  
-- epistemic risk detection  
-- AI liability infrastructure  
-
----
-
-## Current Focus
-
-- runtime governance systems  
-- constraint-based execution  
-- domain mismatch detection  
-- structured decision enforcement  
-
----
-
-## Tech
-
-- Python, JavaScript  
-- constraint systems and execution gating  
-- lightweight deterministic validation layers  
-- agent middleware and interception  
-
----
-
-## Other Work
-
-Wrapline  
-Automation system for receipts, reimbursements, and audit workflows in production environments.  
-Integrates AI extraction, budget logic, and structured financial tracking.
-
----
-
-## Collaboration
-
-Interested in working with:
-
-- agent infrastructure  
-- execution-layer control systems  
-- AI safety as enforcement (not alignment theory)  
-- systems that operate under real-world constraints  
-
----
-
-## Position
-
-This is not model development.
-
-This is control over what models are allowed to do.
-
----
-
-“The problem is not whether AI can think.  
-It’s whether it should be allowed to act.”
-
-If you’re building:
-
-Post-capital systems AI/DAO alignment frameworks or Ecological infrastructure 
-
-Let’s collaborate.
-
-“The future isn’t human vs machine. It’s aligned vs misaligned.”
-
-@LunaTikTok
-
+Interested in agent evaluation, AI operations, and applied AI implementation in Calgary or remotely within Canada.
