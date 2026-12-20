@@ -19,3 +19,13 @@ The BTC challenger scored slightly worse than the market, and the uncertainty in
 A frozen model must beat the market on new data and show positive net results under realistic fill assumptions. Report missing data rather than filling it in. Show how results change without the largest wins. A higher win rate by itself is not a release criterion.
 
 This is a decision record, not a reproducible public backtest. Private code, raw quotes, account records, and fills are not included.
+
+## Run the measurement on invented data
+
+This [small Python example](lenny-evaluation/evaluate_predictions.py) shows the paired scoring rule without publishing the original strategy, records, or forecasts. It rejects late or duplicate observations rather than silently counting them. It does not reproduce the historical backtest.
+
+```sh
+cd case-studies/lenny-evaluation
+python -B evaluate_predictions.py
+python -B -m unittest -v
+```
