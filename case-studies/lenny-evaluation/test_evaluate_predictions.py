@@ -37,3 +37,21 @@ class EvaluationTests(TestCase):
         invalid = Prediction(Fraction(11, 10), window.decision_at)
         with self.assertRaisesRegex(ValueError, "probability"):
             score([replace(window, challenger=invalid)])
+
+    def test_missing_or_noninteger_clock_values_are_rejected(self):
+        window = example()[0]
+        for bad in (float("nan"), float("inf"), True, None, "10"):
+            for malformed in (
+                replace(window, decision_at=bad),
+                replace(window, settled_at=bad),
+                replace(window, challenger=replace(window.challenger, observed_at=bad)),
+                replace(window, market=replace(window.market, observed_at=bad)),
+            ):
+                with self.subTest(value=bad, window=malformed):
+                    with self.assertRaises(ValueError):
+                        score([malformed])
+
+    def test_float_probability_cannot_change_exact_arithmetic(self):
+        window = example()[0]
+        with self.assertRaisesRegex(ValueError, "exact Fraction"):
+            score([replace(window, market=replace(window.market, probability_up=0.6))])

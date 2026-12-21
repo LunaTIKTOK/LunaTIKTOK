@@ -36,8 +36,12 @@ class Score:
 def squared_error(
     prediction: Prediction, decision_at: int, outcome_up: bool
 ) -> Fraction:
+    if type(prediction.observed_at) is not int or type(decision_at) is not int:
+        raise ValueError("forecast and decision timestamps must be integers")
     if prediction.observed_at > decision_at:
         raise ValueError("forecast was not available at decision time")
+    if not isinstance(prediction.probability_up, Fraction):
+        raise ValueError("probability must be an exact Fraction")
     if not 0 <= prediction.probability_up <= 1:
         raise ValueError("probability must be between zero and one")
     return (prediction.probability_up - int(outcome_up)) ** 2
@@ -52,6 +56,8 @@ def score(windows: Iterable[Window]) -> Score:
             raise ValueError("missing or duplicate window id")
         if (
             type(window.outcome_up) is not bool
+            or type(window.decision_at) is not int
+            or type(window.settled_at) is not int
             or window.settled_at <= window.decision_at
         ):
             raise ValueError("window has no valid later settlement")
