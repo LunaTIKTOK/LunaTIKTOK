@@ -25,6 +25,9 @@ I build and test AI workflows that show what they did and stop when the evidence
 18. **[Generation Authorization](https://github.com/LunaTIKTOK/agent-exchange/tree/generation-authorization-pilot/experiments/generation-authorization)** — Two new public registrations and actual proof-of-possession signatures bind each authenticated generation to its prior quorum checkpoint. 15/15 PC tests including 32 generations; enrollment control plane, not secret recovery.
 19. **[Generation-bound Release](https://github.com/LunaTIKTOK/agent-exchange/tree/generation-bound-release-pilot/experiments/generation-bound-release)** — Five stable generation custodians govern two full certified encrypted work episodes, each with ten independent work custodians and actual share gating. 20/20 PC tests; trusted local synthetic fixture.
 
+20. **[Portable Work Audit](https://github.com/LunaTIKTOK/agent-exchange/tree/portable-work-audit-pilot/experiments/portable-work-audit)** — Independently replay signed authorization and actual proof chains without decryption; 13/13 targeted tests and final 20/20 live regression (one intermittent prior transport failure documented).
+21. **[Exact Evidence Log](https://github.com/LunaTIKTOK/agent-exchange/tree/exact-evidence-log-pilot/experiments/exact-evidence-log)** — Commit exact evidence and anchor bytes, verify inclusion and append-only history against independently pinned heads; 12/12 tests, including 4,224 exhaustive mathematical cases.
+
 [Official MCP SDK fork: host review integration](https://github.com/LunaTIKTOK/typescript-sdk/tree/petit-lapin-manifest-review/experiments/manifest-review-pilot) · Four passing local integration tests using the SDK's own in-memory transport; fork-only experiment, not merged upstream.
 
 [Forecast evaluation](case-studies/lenny-paper-evaluation.md) · Why I didn't deploy the challenger, with a runnable synthetic scoring example.
