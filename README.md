@@ -28,6 +28,8 @@ I build and test AI workflows that show what they did and stop when the evidence
 20. **[Portable Work Audit](https://github.com/LunaTIKTOK/agent-exchange/tree/portable-work-audit-pilot/experiments/portable-work-audit)** — Independently replay signed authorization and actual proof chains without decryption; 13/13 targeted tests and final 20/20 live regression (one intermittent prior transport failure documented).
 21. **[Exact Evidence Log](https://github.com/LunaTIKTOK/agent-exchange/tree/exact-evidence-log-pilot/experiments/exact-evidence-log)** — Commit exact evidence and anchor bytes, verify inclusion and append-only history against independently pinned heads; 12/12 tests, including 4,224 exhaustive mathematical cases.
 
+22. **[Durable Witnessed Exact Evidence](https://github.com/LunaTIKTOK/agent-exchange/tree/durable-witnessed-exact-evidence-pilot/experiments/durable-witnessed-exact-evidence)** — Four durable witness stores independently replay exact evidence and append proofs; three votes certify a head, with conflict refusal across reopen. 3/3 reviewed integration tests; synthetic parent-held keys.
+
 [Official MCP SDK fork: host review integration](https://github.com/LunaTIKTOK/typescript-sdk/tree/petit-lapin-manifest-review/experiments/manifest-review-pilot) · Four passing local integration tests using the SDK's own in-memory transport; fork-only experiment, not merged upstream.
 
 [Forecast evaluation](case-studies/lenny-paper-evaluation.md) · Why I didn't deploy the challenger, with a runnable synthetic scoring example.
