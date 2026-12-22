@@ -8,6 +8,8 @@ I build and test AI workflows that show what they did and stop when the evidence
 
 4. **[MCP Manifest Lock](https://github.com/LunaTIKTOK/petit-lapin-mcp/tree/manifest-lock-pilot/experiments/manifest-lock)** — Detects changes to reviewed MCP tool definitions and server identity. 16 local tests passed; proof-of-concept only.
 
+[Official MCP SDK fork: host review integration](https://github.com/LunaTIKTOK/typescript-sdk/tree/petit-lapin-manifest-review/experiments/manifest-review-pilot) · Four passing local integration tests using the SDK's own in-memory transport; fork-only experiment, not merged upstream.
+
 [Forecast evaluation](case-studies/lenny-paper-evaluation.md) · Why I didn't deploy the challenger, with a runnable synthetic scoring example.
 
 [FieldOps Queue](https://github.com/LunaTIKTOK/fieldops-queue) · Three field-service decisions you can verify by hand.
