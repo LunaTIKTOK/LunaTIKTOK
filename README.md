@@ -34,6 +34,8 @@ I build and test AI workflows that show what they did and stop when the evidence
 
 24. **[Authenticated Roster Transition](https://github.com/LunaTIKTOK/agent-exchange/tree/roster-transition-pilot/experiments/roster-transition)** — Old and new 3-of-4 thresholds rotate independently enrolled witness keys; append and rotation share durable vote locks. 14/14 reviewed PC tests. Standalone synthetic model, not private-key recovery.
 
+25. **[Rotating Evidence Log](https://github.com/LunaTIKTOK/agent-exchange/tree/rotating-evidence-log-pilot/experiments/rotating-evidence-log)** — Actual encrypted-work audit histories survive a dual-quorum witness handoff; every signer replays exact evidence before shared durable voting. 4/4 independently reviewed integration tests. Same-host research only.
+
 **[Seven-hour research map](https://github.com/LunaTIKTOK/agent-exchange/blob/local-signing-custody-pilot/experiments/RESEARCH_MAP.md)** — Sixteen verified research milestones, end-to-end architecture, mathematical assumptions, reproducibility guide, limitations and next experiments.
 
 [Official MCP SDK fork: host review integration](https://github.com/LunaTIKTOK/typescript-sdk/tree/petit-lapin-manifest-review/experiments/manifest-review-pilot) · Four passing local integration tests using the SDK's own in-memory transport; fork-only experiment, not merged upstream.
