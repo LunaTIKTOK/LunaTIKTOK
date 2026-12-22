@@ -10,6 +10,8 @@ I build and test AI workflows that show what they did and stop when the evidence
 
 5. **[Dynamic Key Broker](https://github.com/LunaTIKTOK/Cognitive-Firewall-Aperture/tree/dynamic-key-broker-pilot/experiments/dynamic-key-broker)** — Short-lived, one-use decrypt permits, revocation and AES-GCM key rotation. 39 passing local tests; synthetic prototype.
 
+6. **[Sovereign Work Envelope](https://github.com/LunaTIKTOK/agent-exchange/tree/sovereign-work-envelope-pilot/experiments/sovereign-work-envelope)** — Verifiable agent provenance survives an encryption-suite change, with independent signing roles and rollback checks. 28 passing local tests; no production security claim.
+
 [Official MCP SDK fork: host review integration](https://github.com/LunaTIKTOK/typescript-sdk/tree/petit-lapin-manifest-review/experiments/manifest-review-pilot) · Four passing local integration tests using the SDK's own in-memory transport; fork-only experiment, not merged upstream.
 
 [Forecast evaluation](case-studies/lenny-paper-evaluation.md) · Why I didn't deploy the challenger, with a runnable synthetic scoring example.
