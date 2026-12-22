@@ -6,6 +6,8 @@ I build and test AI workflows that show what they did and stop when the evidence
 2. **[CF-KYA Refund Sandbox](https://github.com/LunaTIKTOK/cf-kya-refund-sandbox)** — A mock provider records a refund and times out. The workflow finds the original refund without sending another. Run `python -B demo.py`.
 3. **[Petit Lapin MCP](https://github.com/LunaTIKTOK/petit-lapin-mcp)** — Two local tools flag counterevidence and check declared scope. They advise; they don't authorize actions.
 
+4. **[MCP Manifest Lock](https://github.com/LunaTIKTOK/petit-lapin-mcp/tree/manifest-lock-pilot/experiments/manifest-lock)** — Detects changes to reviewed MCP tool definitions and server identity. 16 local tests passed; proof-of-concept only.
+
 [Forecast evaluation](case-studies/lenny-paper-evaluation.md) · Why I didn't deploy the challenger, with a runnable synthetic scoring example.
 
 [FieldOps Queue](https://github.com/LunaTIKTOK/fieldops-queue) · Three field-service decisions you can verify by hand.
