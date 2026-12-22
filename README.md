@@ -32,6 +32,8 @@ I build and test AI workflows that show what they did and stop when the evidence
 
 23. **[Local Signing Custody](https://github.com/LunaTIKTOK/agent-exchange/tree/local-signing-custody-pilot/experiments/local-signing-custody)** — Five local processes retain distinct ephemeral signing keys; actual evidence replay, durable vote-lock reopen, certified append and fail-closed transport. 3/3 reviewed integration tests; no crash key recovery or remote independence.
 
+**[Seven-hour research map](https://github.com/LunaTIKTOK/agent-exchange/blob/local-signing-custody-pilot/experiments/RESEARCH_MAP.md)** — Sixteen verified research milestones, end-to-end architecture, mathematical assumptions, reproducibility guide, limitations and next experiments.
+
 [Official MCP SDK fork: host review integration](https://github.com/LunaTIKTOK/typescript-sdk/tree/petit-lapin-manifest-review/experiments/manifest-review-pilot) · Four passing local integration tests using the SDK's own in-memory transport; fork-only experiment, not merged upstream.
 
 [Forecast evaluation](case-studies/lenny-paper-evaluation.md) · Why I didn't deploy the challenger, with a runnable synthetic scoring example.
